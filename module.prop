@@ -4,4 +4,4 @@ version=v1.1.0
 versionCode=110
 author=meshanpubgm1-cmd
 description=VtProject Root Module with /data/local/tmp integration & auto-update support
-updateJson=https://raw.githubusercontent.com/meshanpubgm1-cmd/VtProject/main/update.json
+updateJson=https://cdn.jsdelivr.net/gh/meshanpubgm1-cmd/VtProject@main/update.json
