@@ -1,8 +1,9 @@
 {
-  "version": "v1.2.0",
-  "versionCode": 120,
-  "zipUrl": "https://github.com/meshanpubgm1-cmd/VtProject/releases/download/v1.1.0/VtProject.zip",
+  "version": "v1.3.0",
+  "versionCode": 130,
+  "zipUrl": "https://github.com/meshanpubgm1-cmd/VtProject/releases/download/v1.3.0/VtProject.zip",
   "changelog": "https://raw.githubusercontent.com/meshanpubgm1-cmd/VtProject/main/changelog.md"
 }
+
 
 

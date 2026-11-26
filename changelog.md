@@ -1,3 +1,8 @@
+### v1.3.0
+- Added testing file to VT内核配置
+- Updated versionCode to 130
+- Enhanced configuration files
+
 ### v1.1.0
 - Updated versionCode to 110
 - Added new configuration files
