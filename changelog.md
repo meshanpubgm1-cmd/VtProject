@@ -1,7 +1,12 @@
+### v1.4.2
+- Test verification update
+- Updated versionCode to 160
+- Verified automatic update pipeline without manual intervention
+
 ### v1.4.1
 - Updated vt.sh to latest version
 - Preserved existing /data/adb user configuration folders
-- Updated versionCode to 141
+- Updated versionCode to 150
 
 ### v1.3.0
 - Added testing file to VT内核配置

@@ -1,6 +1,6 @@
 #!/system/bin/sh
 echo "========================================"
-echo "          VtProject Shell Runner        "
+echo "          VtProject Shell Runner (v1.4.2)"
 echo "========================================"
 echo "Running in /data/local/tmp under root (uid=$(id -u))"
 echo ""
