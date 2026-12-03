@@ -1,3 +1,8 @@
+### v1.4.3
+- Updated vt.sh to latest version
+- Preserved all existing user configurations and module files
+- Updated versionCode to 170
+
 ### v1.4.2
 - Test verification update
 - Updated versionCode to 160

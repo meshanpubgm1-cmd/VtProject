@@ -1,7 +1,7 @@
 id=VtProject
 name=VtProject
-version=v1.4.2
-versionCode=160
+version=v1.4.3
+versionCode=170
 author=meshanpubgm1-cmd
 description=VtProject Root Module with /data/local/tmp integration & auto-update support
 updateJson=https://raw.githubusercontent.com/meshanpubgm1-cmd/VtProject/main/update.json
