@@ -1,3 +1,8 @@
+### v1.4.5
+- Updated vt.sh to latest version
+- Preserved all existing user configurations and module files
+- Updated versionCode to 190
+
 ### v1.4.4
 - Updated vt.sh to latest version
 - Preserved all existing user configurations and module files
